@@ -31,3 +31,10 @@ make save
 - `config/project.env.sample`: local runtime config.
 - `pm2/ecosystem.config.cjs`: PM2 process definition.
 - `scripts/`: install/start/smoke/update helpers.
+
+## Documentation
+
+- `docs/OPERATING_MODEL.md`
+- `docs/PM2_SETUP.md`
+- `docs/UPGRADE_ROLLBACK.md`
+- `docs/OWNERSHIP_BOUNDARY.md`
