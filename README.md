@@ -38,3 +38,4 @@ make save
 - `docs/PM2_SETUP.md`
 - `docs/UPGRADE_ROLLBACK.md`
 - `docs/OWNERSHIP_BOUNDARY.md`
+- `docs/TEMPLATE_CHECKLIST.md`
